@@ -1,0 +1,1 @@
+Upload every file and folder from this ZIP directly to the root of 3ZJAU6.github.io. index.html must be directly visible in the repository root.
